@@ -114,19 +114,21 @@
                                     </div>
                                 </div>
 
-                                <div class="confidence-meter">
-                                    <h4>Model Confidence</h4>
-                                    <div class="progress" style="height: 30px;">
-                                        <div class="progress-bar bg-{{ 'danger' if result == 'FAKE' else 'success' }}" 
-                                             role="progressbar" 
-                                             style="width: {{ (confidence * 100)|round }}%">
-                                            {{ (confidence * 100)|round }}%
-                                        </div>
+                            <div class="confidence-meter">
+                                <h4>Model Confidence</h4>
+                                <div class="progress" style="height: 30px;">
+                                    <div class="progress-bar bg-{{ 'danger' if result == 'FAKE' else 'success' }}" 
+                                         role="progressbar" 
+                                         style="width: {{ (confidence * 100)|round }}%">
+                                        {{ (confidence * 100)|round }}%
                                     </div>
-                                    <small class="text-muted">
-                                        Confidence: {{ "%.2f"|format(confidence * 100) }}%
-                                    </small>
                                 </div>
+                                <small class="text-muted">
+                                    Confidence: {{ "%.2f"|format(confidence * 100) }}%
+                                </small>
+                            </div>
+
+                            <div class="mt-4">
 
                                 <div class="file-info mb-4">
                                     <div class="alert alert-info">
